@@ -8,4 +8,4 @@ At first I search network simulator using python, I found a python module called
 Then I found another open source python module for p2p network [here](https://github.com/heikoheiko/p2p-network-simulator) using [simpy](https://simpy.readthedocs.io/en/latest/). This quite attracts me. I think I may investigate it. There're two examples in its [slide](https://stefan.sofa-rockers.org/downloads/simpy-ep14.pdf). Seems interesting!
 The other network simulator I've seen often is  ns2 or [ns3](https://www.nsnam.org/). I found a chinese reference [here](http://read.pudn.com/downloads77/ebook/295351/NS2-new.pdf) and a lot of introduction of it. n23 seems to be a well-maintained network simulator, but it is based on c++. Since I prefer to use python, this could be my plan B.
 ### Netkit
-And a parser of a python file compiler called ``[autonetkit](http://autonetkit.org/)`` for ``[Netkit](http://wiki.netkit.org/index.php/Main_Page)``
+And a parser of a python file compiler called [autonetkit](http://autonetkit.org/) for [Netkit](http://wiki.netkit.org/index.php/Main_Page)
