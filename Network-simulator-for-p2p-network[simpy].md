@@ -1,7 +1,7 @@
 As introduced in its official [page](https://simpy.readthedocs.io/en/latest/), SimPy is a process-based discrete-event simulation framework based on standard Python.
 What does continuous simulations mean? It says SymPy has no features that help user with continuous simulation with SimPy. But I do understand that SimPy is better in processes interact with each other or with shared resources.
 ### Concepts
-``processes`` The behavior of active components, I could take it as node in network?
+``processes`` The behavior of active components, I could take it as node in network, but it could be the process running in the node either.
 
 ``environment`` Where all processes live, I could take it as whole network?
 
